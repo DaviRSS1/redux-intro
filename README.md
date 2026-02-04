@@ -1,16 +1,73 @@
-# React + Vite
+# 🏦 The React-Redux Bank
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**The React-Redux Bank** is a React application built for **study purposes**, created to practice and reinforce modern Redux patterns using **Redux Toolkit** by simulating a simple banking system.
 
-Currently, two official plugins are available:
+The app allows users to open a bank account, deposit and withdraw money, request loans with a defined purpose, and manage account state through a centralized Redux store.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The project also integrates an external currency conversion API and uses async actions to handle exchange rate operations during deposits, helping practice real-world Redux data flows.
 
-## React Compiler
+This project focuses on understanding Redux Toolkit architecture, slices, async logic, and predictable state management in React applications.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+🌐 Live Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+👉 Access the application:  
+https://redux-intro-brown.vercel.app/
+
+---
+
+## 🚀 Features
+
+- Open a bank account
+- Deposit money into the account
+- Withdraw money
+- Request loans with a defined purpose
+- Pay back loans
+- Currency conversion using an external API
+- Async operations handled via Redux Toolkit
+- Centralized global state management
+- Predictable reducer-driven state transitions
+
+---
+
+## 🧠 Concepts Practiced
+
+This project was built to strengthen practical knowledge in:
+
+- Redux Toolkit architecture
+- Creating slices with `createSlice`
+- Store configuration with `configureStore`
+- Immutable state updates using Immer
+- Dispatching actions from React components
+- Async operations in Redux
+- Connecting Redux state to UI components
+- Predictable global state management
+
+---
+
+## 🛠️ Built With
+
+- React
+- Redux Toolkit
+- React Redux
+- JavaScript
+- CSS
+- External currency exchange API
+- Vercel for deployment
+
+---
+
+## 🎯 Purpose of the Project
+
+This application was developed purely for **learning and experimentation**, serving as a practical way to understand modern Redux patterns and state management architecture used in real-world applications.
+
+The goal is to strengthen Redux Toolkit knowledge and build confidence working with global state and async data flows in React projects.
+
+---
+
+## 👤 Author
+
+Developed by **Davi**  
+🔗 LinkedIn: https://www.linkedin.com/in/davi-reghim-13b995272/  
+💻 GitHub: https://github.com/DaviRSS1
