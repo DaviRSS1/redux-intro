@@ -19,7 +19,7 @@ function AccountOperations() {
   } = useSelector((state) => state.account);
 
   function handleDeposit() {
-    dispatch(deposit(depositAmount, currency));
+    dispatch(deposit(depositAmount));
     setDepositAmount(0);
     setCurrency("USD");
   }
