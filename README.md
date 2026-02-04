@@ -1,16 +1,61 @@
-# React + Vite
+# 🏦 Redux Bank Simulator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Redux Bank Simulator** is a React application built for **study purposes**, created to practice and reinforce Redux fundamentals by simulating a simple bank account system.
 
-Currently, two official plugins are available:
+The app allows users to open an account, deposit and withdraw money, request loans with a defined purpose, and pay loans — all managed through Redux state updates without using Redux Toolkit.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project focuses on understanding classic Redux architecture, including reducers, actions, and the store flow.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- Open a bank account
+- Deposit money into the account
+- Withdraw money
+- Request a loan with a defined purpose
+- Pay back loans
+- Close account
+- Centralized state management using Redux
+- Clear state transitions through reducer logic
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧠 Concepts Practiced
+
+This project was built to strengthen practical knowledge in:
+
+- Redux core concepts
+- Store creation and management
+- Actions and action creators
+- Reducer logic and state transitions
+- Immutable state updates
+- Dispatching actions from React components
+- Connecting Redux state to UI
+- Predictable state flow in applications
+
+---
+
+## 🛠️ Built With
+
+- React
+- Redux (classic implementation)
+- React Redux
+- JavaScript
+- CSS
+
+---
+
+## 🎯 Purpose of the Project
+
+This application was developed purely for **learning and experimentation**, serving as a practical way to understand how Redux works internally before using abstractions like Redux Toolkit.
+
+The goal is to deeply understand state management fundamentals and reducer-driven application flow.
+
+---
+
+## 👤 Author
+
+Developed by **Davi**  
+🔗 LinkedIn: https://www.linkedin.com/in/davi-reghim-13b995272/  
+💻 GitHub: https://github.com/DaviRSS1
